@@ -11,7 +11,7 @@ workflows:
           unzip -o quran-live-projet-complet.zip
           cd quran-live-projet
           npm install
-                    npm install -D typescript
+                    npm install -D typescript@5.5.4
           npx cap add android
           cp google-services.json android/app/google-services.json
           python3 scripts/preparer-android.py
